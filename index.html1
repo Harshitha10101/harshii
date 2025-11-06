@@ -1,0 +1,32 @@
+<html>
+<head>
+<title>jane gene mana</title>
+</head>
+<h1>Ravindra Nath tagger</h1>
+</stacher>
+<p><b> Jana Gana Mana Adhinaayak Jaya Hey</b></p>
+<p><b>Bhaarat Bhaagya Vidhaataa</b></p>
+<p><b>Panjaab Sindhu Gujarat Maraatha</b></p>
+<p><b>Draavid Utkal Banga</b></p>
+<p><b>Vindhya Himaachal Yamuna Ganga</b></p>
+<p><b>Uchchhal Jaladhi Taranga</b></p>
+<p><b>Tav Shubh Naamey Jacey</b></p>
+<p><b>Tav Shubh Aashish Maange</b></p>
+<p><b>Gaahey Tav Jayagaathaa</b></p>
+<p><b>Jana Gana Mangal Daayak</b></p>
+<p><b>Jaya Hey Bhaarat Bhaagya Vidhaataa</b></p>
+<p><b>Jaya Hey Jaya Hey Jaya Hey</b></p>
+<p><b>Jaya Jaya Jaya Jaya Hey</b></p>
+</html>
+</head>
+
+
+
+
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+function car(){
+  return <h2> hi,im a car!</h2>;}
+  const root=ReactDOM.createRoot (doccument.getElementById('root'));
+  root.render(<car/>); 
+
